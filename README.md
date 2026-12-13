@@ -8,10 +8,11 @@ Entry for make.fun's ["One Image: The Cat Is Innocent"](https://make.fun/bounty/
 
 ## The joke
 
-A grey cat sits perfectly upright, wide-eyed and blameless, flour dusted
-on its whiskers — right beside a tipped-over bag of flour, with a trail of
-white pawprints leading from the spill straight to its paws. The cat denies
-everything. The pawprints disagree.
+A grey tabby cat sits bolt upright, wide-eyed and blameless, wrapped head
+to tail in unspooled toilet paper like a mummy, an empty cardboard
+toilet-paper roll perched on its head like a little hat, shredded paper
+strewn all over the floor around its paws. The cat denies everything. The
+toilet paper disagrees.
 
 ## How it works
 
